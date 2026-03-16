@@ -2,6 +2,7 @@
 
 namespace BelTCrypto.Core.Interfaces.Old;
 
+[Obsolete]
 public interface IBelTEcbTransformOld : ICryptoTransform
 {
 }
