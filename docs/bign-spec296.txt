@@ -1,0 +1,2169 @@
+    34.101.45-2013
+ 
+
+   
+
+   
+    
+ 
+
+I ii i 
+
+  I I
+I    
+I 
+
+   
+   
+ 34.101.45-2013
+
+ 004.056.55.021(083.74)(476)   35.240.01   05
+
+ :   ,  , -
+
+     
+
+                                                  
+     ,  ,      -
+         -
+  «    ».
+
+     1      «-
+-      »
+
+      -     
+     2        -
+   30  2013 .  45
+     3    34.101.45-2011
+
+        
+II
+                                                                                                         34.101.45-2013
+
+                                         
+
+1   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+2   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+3    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+4  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+
+    4.1   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+    4.2    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+5   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+    5.1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+    5.2   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+    5.3    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+    5.4  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+    5.5   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+    5.6   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+6      . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+    6.1       . . . . . . . . . . . . . . . . . . . . . . 9
+    6.2     . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+    6.3     . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+7   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+    7.1       . . . . . . . . . . . . . . . . . . . . . . . . 12
+    7.2   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+  ()    . . . . . . . . . . . . . . . . 15
+  ()     . . . . . 16
+  ()     18
+  ()   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+  ()  .1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+  ()     . . . . . . . . . . . . . . . . . . . . . . . 31
+  () -  . . . . . . . . . . . . . . . . . . . . . 34
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+
+                                                                                                                      III
+                                                                                                         34.101.45-2013
+
+           
+
+                            
+                 
+        
+
+                                I ii i 
+               I I
+     I     I 
+
+                                     Information technology and security
+               Digital signature and key transport algorithms based on elliptic curves
+
+                                                                                    2014-01-01
+
+    1  
+
+            
+  ( -- ),   ,   -
+        , 
+   ,   .
+
+            -
+ ,       .
+
+    2  
+
+       c      -
+         ( --
+):
+
+      34.101.17-2012    .  
+  
+
+      34.101.19-2012    .  -
+       
+
+      34.101.23-2012    .  -
+ 
+
+      34.101.26-2012    .  -
+    (OCSP)
+
+      34.101.31-2011  .  . -
+     
+
+      34.101.47-2012    . 
+   
+
+      1176.2-99  .  .  -
+     
+
+      34.973-91 ( 8824-87)  .  
+.  -   1 (.1)
+
+      34.974-91 ( 8825-87)  .  
+.      - 
+ 1 (.1)
+
+       --       
+        ,     1   ,   -
+        ,    .  
+
+                                                                                                                        1
+ 34.101.45-2013
+
+        (),       -
+        () .      -
+      ,  ,      ,   ,  
+       .
+
+    3   
+
+             -
+:
+
+     3.1 : ,     -
+     ,   , -
+    .
+
+     3.2 :  ,     -
+   ,   .
+
+     3.3  : ,     ,   -
+         
+     .
+
+     3.4 :    8.
+     3.5  : ,     ,   -
+ ,         
+         .
+     3.6 :  ,     
+(, )  .
+     3.7  : ,     ,  
+        
+     .
+     3.8 :     , -
+      
+ .
+     3.9 :    .
+     3.10  : ,       
+         , 
+ ,     .
+     3.11  :       -
+.
+     3.12 -:    ,  
+          
+     ()  .
+     3.13 :  -.
+     3.14 :  ,        -
+.
+     3.15   ; :   -
+,      ,   -
+  ,       
+     .
+
+    4 
+
+     4.1  
+
+2
+                             34.101.45-2013
+
+{0, 1}             {0, 1};
+
+{0, 1}*            {0, 1} ( 
+              0);
+
+||              {0, 1}*;
+
+{0, 1}*         {0, 1}*,    ;
+
+               {0, 1}       ;
+
+               {0, 1}*      ,   ||;
+             12 . . . 12 . . .    = 12 . . .    = 12 . . . ;
+01234...16     {0, 1}4*  ,  
+                  -
+              (, 10100010 = A216);
+
+ mod                     ,
+            . .    {0, 1, . . . ,  - 1} ,     - ;
+
+   (mod )       , . .  mod  =  mod ;
+
+              = 12 . . .   {0, 1}   = 12 . . .   {0, 1}   =
+            12 . . .   {0, 1}    = ( + ) mod 2;
+¯           )   = 12 . . . 8  {0, 1}8  271 + 262 + . . . + 8 
+            )   = 1  2  . . .  ,   {0, 1}8,  ¯1 + 28¯2 + . . . + 28(-1)¯;
+ 8                 {0, 1}8 ,  ¯ =  mod 28;
+
+F            ,   {0, 1}8  ¯ + ¯8;
+( )
+                 {0, 1, . . . , -1}   
+                ,     ;
+   
+                    F  : 0, 
+             = 0; 1,   --     ,  -1  
+            ;
+
+*,(F)        ,   F   (, ), ,   F,  2 = 3 +
+             + ,     ;
+
+              ;
+
+,(F)         *,(F)  {}    ,  
+             ;
+
+               ,(F)     ,   ;
+
+             ,    {128, 192, 256};
+
+              = (, )  *,(F),  22-1 <  < 22,  2  2;
+               *,(F)       ,   | |;
+                ;
+
+              ( )    -
+              ;
+
+
+belt-hash    ,    34.101.31 ( 6.9.3);
+
+OID()           ,   -
+               34.973,  34.974.
+
+                                                                           3
+ 34.101.45-2013
+
+     4.2   
+
+     4.2.1 
+             {0, 1}.
+     .      -
+  
+
+                    = 10110001100101001011101011001000.
+
+     -- 1,  -- 0, . . . ,  -- 0.
+             .
+
+       (. -
+ 1):
+
+ 1
+
+                                                           
+
+     0000     016    0001     116    0010     216    0011     316
+     0100     416    0101     516    0110     616    0111     716
+     1000     816    1001     916    1010     A16    1011     B16
+     1100     C16    1101     D16    1110     E16    1111     F16
+
+         .    
+ :
+
+           10110001 = B116, 10010100 = 9416, 10111010 = BA16, 11001000 = C816.
+
+     4.2.2   
+       = 12 . . . 8     --  ¯ = 271 + 262 + . . . + 8.
+,    
+
+177 = 27 + 25 + 24 + 1, 148 = 27 + 24 + 22, 186 = 27 + 25 + 24 + 23 + 21, 200 = 27 + 26 + 23.
+
+           ,     
+,    8.       -
+   «   » (little-endian): ,
+    ,  -- . ,   -
+ 
+
+                         ¯ = 177 + 28 · 148 + 216 · 186 + 224 · 200 = 3367670961.
+
+     4.2.3  
+
+      F          
+     .  F      -
+ .      0,    --
+ 1 ( . [1]).
+
+        ,   F     . -
+       - .     {1, 2, . . . ,  - 1}   
+    {1, 2, . . . ,  - 1} ,    1 (mod ).
+
+     ,   F7 :
+
+                  4 + 5 = 2, 4 · 5 = 6, 4 - 5 = 4 + (7 - 5) = 6, 4/5 = 4 · 3 = 5.
+
+4
+                                                34.101.45-2013
+
+        F     -
+ . ,  3     7:
+
+                                            1 = 12, 2 = 32, 4 = 22.
+ 7 ( 1 ) = 7 ( 2 ) = 7 ( 4 ) = 1.  , 7 ( 0 ) = 0  7 ( 3 ) = 7 ( 5 ) = 7 ( 6 ) = -1.
+
+     4.2.4  
+
+       > 3  43 + 272  0 (mod ).  *,(F)    -
+ 2 = 3 +  +   ,   F.     -
+    F,   (, )   
+.          
+  ,(F) ( . [2]). ,
+
+4,1(F7) = {, (0, 1), (0, 6), (4, 2), (4, 5)}.
+
+ ,(F)       :
+
+1  +  =  +  =      ,(F).
+2   = (, )  *,(F),  - = (,  - )   + (- ) = .
+3  1 = (1, 1)  *,(F), 2 = (2, 2)  *,(F)  2 = -1,  1+2 = (3, 3),
+                                     
+                                      2 - 1
+                                              , 1 = 2,
+                                       2 - 1
+ 3 = 2 - 1 - 2, 3 = (1 - 3) - 1,  =
+                                           2
+                                      31 + 
+                                              , 1 = 2
+                                       21
+
+(   F).
+
+      -     -
+
+  . ,   = (4, 2)  4,1(F7)    :
+
+2 = (4, 2) + (4, 2) = (0, 1),        3 = (0, 1) + (4, 2) = (0, 6),
+4 = 2(0, 1) = (4, 5),                5 = (0, 1) + (0, 6) = .
+
+,  0 = .
+
+     4.2.5  
+
+       34.973   -   1 
+   .      -
+    .
+
+           .
+     .  
+  . ,   -
+ belt-hash    34.101.31  {1 2 112 0 2 0 34 101 31 81}.
+
+           ,  
+ 34.974      . , OID(belt-hash) =
+06092A7000020022651F5116.
+
+    5  
+
+     5.1 
+
+         ,    -
+    .     
+
+                                                                    5
+ 34.101.45-2013
+
+   ,        
+    .     -
+   ,       
+     .      -
+  ,          
+       .
+
+       --       1176.2.   
+       1176.2          ,
+               -
+      .
+
+              [3].  -
+         
+  .       
+,   .     
+ (  )     .
+
+             
+   ,      .
+        . -
+        ,   -
+         
+.    ,    
+         
+,      . , 
+ 34.101.19       -
+ .
+
+       ,       -
+       ,     -
+  .     
+,         
+  .       
+    .
+
+             -
+     .    
+    .     -
+   .      
+ .
+
+             ,
+          
+ ,   .
+
+           ,   -
+        .
+
+            . 
+      .
+
+          -   1
+(.1),    34.973.     
+  ,        -
+.         -
+ ,     .1.  ,  
+
+6
+                           34.101.45-2013
+
+         (-
+   34.101.17),      ( 34.101.19),
+  ( 34.101.23),      
+( 34.101.26).
+
+                -
+.   [4].
+
+          - .
+
+     5.2  
+
+        ,     
+  .       
+    .     ,   -
+      ,    .
+       ,    -
+.
+
+            {128, 192, 256}.    
+      2 . C
+        
+      .
+
+         , , ,   
+ .  ,    ,   , -
+  .
+
+              
+{128, 192, 256}.           -
+       2 .
+
+5.3   
+
+ .    ,   : 22-1 <
+
+ < 22,   3 (mod 4).    F,    
+.     ,     -
+
+  (,  = 22 - ,   --   ).
+
+() , .   ,   F,   -
+
+:  = 0,    = 1, 43 + 272  0 (mod ).  ,     
+         
+
+     ,(F).
+      .     ,     .   
+
+     {0, 1}64,     -
+
+ .
+
+      .    ,(F)     =
+|,(F)|.  ,     -
+:  -- , 22-1 <  < 22,  = ,       - 1   = 1, 2, . . . , 50.
+
+       .      *,(F)   = (0, ),   =
+(+1)/4 mod .  , 2,. . . , ( -1)      *,(F),
+  = .
+
+       6.1.3. 
+
+    6.1.4.
+
+ --       .
+      .    
+  ,   ,    .
+
+                          7
+ 34.101.45-2013
+
+     5.4 
+
+           {1, 2, . . . ,  - 1}.    
+    *,(F).       
+ 6.2.2.       6.2.3.
+
+             -
+   ,    . 
+       
+,   ,      -
+ .
+
+        ,       -
+    {1, 2, . . . ,  - 1}.       -
+  .       
+    .
+
+              -
+ ,  ,     ,
+   34.101.47    .    
+  ,     ,  
+.         .
+
+       --   --    {1, 2, . . . ,  - 1} -- , 
+      ,   : c      -
+      ,     .       -
+            {0, 1}2   ,     -
+       ¯  {1, 2, . . . ,  - 1},     ¯  .  -
+         22/( - 1) -.
+
+              -
+  ,   6.3.3.     , 
+ -- -  .
+
+                  (
+     ),       .
+     .
+
+           .  -
+        2,  -
+   --  4.
+
+     5.5  
+
+              ,
+          -
+ ().
+
+            ,   -
+    2. ,   = 128     
+,   belt-hash.
+
+            .  -
+       .  -
+ OID()      .
+
+            .
+ ,    ,  , 
+  ,   -.
+
+8
+                                                                                                         34.101.45-2013
+
+     5.6  
+
+           .  -
+     {0, 1}128,     
+,    , ,  .  -
+     .   -
+    .       , 
+   ,    .  -
+  = 0128.
+
+              .
+           . 
+-     ,  
+           .
+
+    6     
+
+     6.1      
+
+     6.1.1    
+
+            -
+     {128, 192, 256},       .
+   : 22-1 <  < 22,   3 (mod 4), 0 <  < .
+
+             
+{0, 1}64,   (0 <  < ),   (22-1 <  < 22)     
+*,(F).
+
+            
+ ,    ,  ,      . 
+, , ,    ,   {0, 1}64,     
+.
+
+              .
+  ,        -
+      .   
+.
+
+     6.1.2    
+
+      belt-hash.    belt-hash, -
+   34.101.31 ( 6.9.3).       
+{0, 1}*,  -- -   {0, 1}256.
+
+        .   6   -
+      .   
+       ,   -
+ --  --  (. [2],  4.2.3).
+
+      .   7.2       2.3 -
+     .   
+   -- ,   .1.3 ( ).
+
+        .   5.1     
+ 5.4    ,     -
+    .      -
+  ,   .2.3 ( ).
+
+      .     {0, 1}4.
+
+                                                                                                                        9
+ 34.101.45-2013
+
+      .     {0, 1}512.
+
+     6.1.3     
+
+             -
+:
+
+     1    .
+     2    2  2.
+     3    belt-hash(  )  belt-hash(  (  164)).
+     4     mod .
+     5 ( )   :
+
+         1)  = 1;
+         2) 43 + 272  0 (mod ),
+    1.
+     6    |,(F)|.
+     7     :
+         1) 22-1 <  < 22;
+         2)  -- ;
+         3)  = ;
+         4)   1 (mod )   = 1, 2, . . . , 50,
+    1.
+     8    (0, (+1)/4 mod ).
+     9  (, , , ).
+
+     6.1.4     
+
+             :
+     1      ,    < 22.
+     2     :
+
+         1)   {128, 192, 256};
+         2) 22-1 < ,  < 22;
+         3) ,  -- ;
+         4)   3 (mod 4);
+         5)  = ;
+         6)   1 (mod )   = 1, 2, . . . , 50,
+  .
+     3    2  2.
+     4    belt-hash(  )  belt-hash(  (  164)).
+     5     :
+         1) 0 < ,  < ;
+         2)    (mod );
+         3) (43)+ 272  0 (mod );
+         4)  = 1;
+         5)  = (0, (+1)/4 mod );
+         6)  = ,
+  .
+     6  .
+
+10
+                                                                                                         34.101.45-2013
+
+     6.2    
+
+     6.2.1    
+
+             , ,
+, , ,      .  
+   6.1.4.
+
+               
+{1, 2, . . . ,  - 1}       *,(F).
+
+             ,
+, ,      ,     =
+(, ),  ,  --  .     -
+   6.1.4.
+
+              
+.   ,      .   -
+ .
+
+     6.2.2    
+
+            :
+
+                                            
+
+     1    {1, 2, . . . ,  - 1} (    5.4).
+     2    .
+     3  (, ).
+
+     6.2.3    
+
+            :
+     1     :
+
+         1) 0  ,  < ;
+         2) 2  3 +  +  (mod ),
+  .
+     2  .
+
+     6.3    
+
+     6.3.1    
+
+            
+     , 22-1 <  < 22,    
+{1, 2, . . . ,  - 1}  -  = ()  {0, 1}2    (.
+ 1  7.1.3).    OID().  
+    = /64 ( = 2, 3  4).
+
+             
+{1, 2, . . . ,  - 1}.
+
+     6.3.2    
+
+      belt-hash.    belt-hash, 
+ 6.1.2.
+
+      belt-block.    belt-block, -
+   34.101.31 ( ,  6.1.3).   
+    {0, 1}128     {0, 1}256,  --  -
+   {0, 1}128.
+
+                                                                                                                       11
+ 34.101.45-2013
+
+      .    = 1  2  . . .  ,    {0, 1}128.
+      .
+
+      .     {0, 1}128.     -
+  .
+
+      .     {0, 1}*.    -
+,      , .  
+  .      .
+
+      .     {0, 1}256.     -
+  .
+
+     6.3.3     
+
+             :
+     1    .
+     2    belt-hash(OID()  2  ).
+     3    .
+     4   = 1, 2, . . . :
+
+         1)   = 2, 
+             (a)   1;
+
+         2)   = 3, 
+             (a)   1  2;
+             (b) 1  2;
+
+         3)   = 4, 
+             (a)   1  2  3;
+             (b) 1  2;
+             (c) 2  3;
+
+         4) -1  belt-block(, )    128;
+         5)   ;
+         6)    2    {1, 2, . . . ,  - 1},     5.
+     5    .
+     6  .
+
+    7  
+
+     7.1      
+
+     7.1.1    
+
+           , , , , ,  -
+    .    
+ 6.1.4.          -
+ ,    < 22.
+
+        ,    
+     {0, 1}*      {1, 2, . . . ,  - 1}.
+
+              {0, 1}3 -- -
+ .
+
+        ,    
+     {0, 1}*,    {0, 1}*      *,(F).
+       6.2.3.
+
+              .  
+,      .    .
+
+12
+                                                                                                         34.101.45-2013
+
+     7.1.2    , 
+
+      belt-hash.    belt-hash, 
+ 6.1.2.
+
+      .    ,    {0, 1}*
+ {0, 1}2.      5.5.
+
+        .     
+    {1, 2, . . . ,  - 1}.       5.4.
+
+      .     {0, 1}2.
+      .     ,(F).
+      .        {0, 1}.
+
+7.1.3     
+
+    0  {0, 1}  1  {0, 1}2.    
+
+  :
+
+1    ().
+
+                                   
+
+2    {1, 2, . . . ,  - 1} (    5.4).
+
+3    .                          
+4  0  belt-hash(OID()  2  ) .
+                  
+5  1  ( -  - (0 + 2 )) mod  2.
+
+6    0  1.
+
+7  .
+
+7.1.4     
+
+      :
+
+1  || = 3,   .
+2      = 0  1,  0  {0, 1}, 1  {0, 1}2.
+
+3  1  ,   .
+
+4    ( ().    )
+5    (1 + ) mod   + (0 + 2).
+
+6   = ,   .         
+7    belt-hash(OID()  2  ) .
+
+8  0 = ,   .
+
+9  .
+
+     7.2  
+
+     7.2.1    
+
+            , , , ,
+,      .   -
+   6.1.4.        
+  ,    < 22.
+
+        ,    
+       {0, 1}8*,     {0, 1}128
+     *,(F)  .       128.
+       6.2.3.
+
+              {0, 1}2+||+128 --
+  .
+
+                                        13
+ 34.101.45-2013
+
+        ,     -
+      {0, 1}*,    {0, 1}128   
+      {1, 2, . . . ,  - 1}  .
+
+             , 
+   {0, 1}| |-2-128 -- ,      .  -
+    .
+
+     7.2.2    
+      belt-keywrap.   belt-keywrap,  
+ 34.101.31 ( 6.8.3).     
+   {0, 1}8*,    {0, 1}128      {0, 1}256.  -
+      {0, 1}||+128.
+      belt-keyunwrap.   belt-keyunwrap, 
+  34.101.31 ( 6.8.4).     
+   {0, 1}*,    {0, 1}128      {0, 1}256.  -
+    ,      {0, 1}| |-128.
+        .     
+    {1, 2, . . . ,  - 1}.       5.4.
+       .      {0, 1}256.   
+   .
+      .    = (, )  *,(F).
+
+     7.2.3    
+             :
+
+                                            
+
+     1    {1, 2, . . . ,  - 1} (    5.4).
+     2    .
+     3    256.
+     4    2  belt-keywrap(, , ).
+     5   .
+
+     7.2.4    
+             :
+     1      8  | | < 2 + 256,   .
+     2     0  1,  0  {0, 1}2, 1  {0, 1}| |-2.
+     3     0.
+     4    ,   .
+     5    (3 +  + )(+1)/4 mod .
+     6  2  3 +  +  (mod ),   .
+     7   = (, ).
+     8    256.
+     9  belt-keyunwrap(1, , ) = ,   .
+     10    belt-keyunwrap(1, , ).
+     11  .
+
+14
+                                                           34.101.45-2013
+
+                    
+
+                           ()
+
+  
+
+       --  ,   {1 2 . . . }  -
+   34.973.     
+
+: 1, 2, . . . ,  --   ;   2; 1  {0, 1, 2}; 
+1  {0, 1},  2 < 40.
+
+       OID()  401 + 2, 3, . . . ,    -
+,         . 
+
+     
+
+                0   < 128,
+     = 128,
+
+            =0
+
+  = 0,   = 0,   = 0 = 0   = 0.     
+
+128 + 8  128 + -18  . . .  128 + 18  08.
+
+            = | |/8  .   < 128, 
+    = 8.    128,     
+
+                0   < 256,   = 0,
+     = 256,
+
+            =0
+
+  
+
+                           = 129 + 8  8  -18  . . .  08.
+ OID()  
+
+                                             OID() = 0616    .
+
+     ,  {1 2 112 0 2 0 34 101 31 81}   42, 112,
+0, 2, 0, 34, 101, 31  81.     2A16, 7016, 0016, 0216, 0016, 2216,
+6516, 1F16  5116,     = 2A7000020022651F5116.   
+  = 0916.      
+ : 06092A7000020022651F5116.
+
+                                                          15
+ 34.101.45-2013
+
+                               
+
+                                   ()
+
+        
+
+       .1 -- .3     
+   .
+
+ .1 --   ( = 128)
+
+     2256 - 189                     FFFFFFFF FFFFFFFF FFFFFFFF  FFFFFFFF  FFFFFFFF16
+256  43FFFFFF FFFFFFFF FFFFFFFF                                 FFFFFFFF  FFFFFFFF16
+     2256 - 192                     FFFFFFFF FFFFFFFF FFFFFFFF  EDA8F315  156CCE7716
+256  40FFFFFF FFFFFFFF FFFFFFFF     6950F54C BEFBD8E4 AB3AC1D2
+256  F1039CD6 6B7D2EB2 53928B97                                 FFFFFFFF  FFFFFFFF16
+     5E380100 0000000016            350978545 619999225         9FD616FB  3CFCF76B16
+     2256 - 51 359303463 308904523  D68E5CD9 FFFFFFFF FFFFFFFF
+256  07663D26 99BF5A7E FC4DFB0D     66399178 5D83D651 A3C9E45C
+256  936A5104 18CF291E 52F608C4
+
+ .2 --   ( = 192)
+
+     2384 - 317
+384  C3FEFFFF FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF
+     FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF16
+     2384 - 320
+384  C0FEFFFF FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF
+     FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF16
+384  64BF7368 23FCA7BC 7CBDCEF3 F0E2BD14 3A2E71E9 F96A21A6 96B1FB0F BB482771
+     D2345D65 AB5A0733 20EF9C95 E1DF753C16
+     23AF0000 0000000016
+     2384 - 9886 438520659 958522437 788006980 660965037 549058207 958390857
+384  B7A70CF3 3FDCB73D 0AFFA4A6 E7DA4680 BB7BAF73 03C4CC6C FEFFFFFF FFFFFFFF
+     FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF16
+384  51C433F7 31CB5EEA F9422A6B 273E4084 55D3B166 9EE74905 A0FF86DC 119A723A
+     89BF2D43 7E113063 9E9E2EA8 2482435D16
+
+16
+                                                                34.101.45-2013
+
+ .3 --   ( = 256)
+
+     2512 - 569                  FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF
+512  C7FDFFFF FFFFFFFF FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF16
+     FFFFFFFF FFFFFFFF FFFFFFFF
+     2512 - 572                  FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF
+512  C4FDFFFF FFFFFFFF FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF16
+     FFFFFFFF FFFFFFFF FFFFFFFF  272286EA  43A2AC87  8C003329  955E24C4  B5DC1127
+512  909C13D6 98693409 7AA2493A  EEA9C65B  8958FD60  6A5D8CD8  438C3B93  4459B46C16
+     88B0ADDA E313CE17 51255DDD
+     AE170200 0000000016         E5CA1B36  F413212E  B0EB6BF2  4E009801  2C09C0B2
+512  F18E060D 49ADFFDC 32DF5695  FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF  FFFFFFFF16
+     FFFFFFFF FFFFFFFF FFFFFFFF  B983AA67  6122E8EE  957377FF  D26FFA0E  E2DD7369
+512  BDEDEFCE 6FAE92B7 040D4CC9  B341ABB0  AB8FD1A0  F7E682B1  817603E4  7AFF26A816
+     DACACC00 1BF8EDD2 E2BC61B3
+
+                                                                                     17
+ 34.101.45-2013
+
+                                        
+
+                                                ()
+
+             
+
+     .1 
+
+       ( -- ),   [5],  -
+          .
+     ,   
+    .
+
+              -
+    .  ,   -
+      34.101.19     
+ :   ,     .
+
+           .  
+           -
+ 6.2.2.        .
+
+        .   -
+          . 
+   ,         7.1.3
+   .      
+      .
+
+              -
+  .     -
+        ,   
+.
+
+                -
+           ,  -
+ .2.3.       ,   
+      ,     -
+       .
+
+          .  
+   .2.4,      .2.5.  
+       .    -
+     ,    .   
+      (. .3).
+
+               ( 
+    , . .2.2).
+
+     .2 
+
+     .2.1    
+
+           , , , , , 
+    .    -
+  6.1.4.         
+ ,    < 22.
+
+        ,    
+      {0, 1}*,    {0, 1}* ,
+
+18
+                                                                                                         34.101.45-2013
+
+  ,      *,(F)  .
+       6.2.3.
+
+             -
+ ,   :     {0, 1, . . . ,  - 1}     
+*,(F).    ,       
+       .
+
+        ,    
+     {0, 1}*,    {0, 1}*     
+{0, 1, . . . ,  - 1}.
+
+              {0, 1}3 --
+  .
+
+        ,    
+     {0, 1}*,    {0, 1}*, 
+   {0, 1}*,    = (, ),  ,  --  ,  -
+    *,(F)  .     
+  6.2.3.
+
+              .  
+,      ,    -
+ .    .
+
+     .2.2    , 
+
+      belt-hash.    belt-hash, 
+ 6.1.2.
+
+        .   4   
+,         -
+.          ,
+  6.2.3.
+
+      .    ,    {0, 1}*
+ {0, 1}2.      5.5.
+
+        .     
+    {1, 2, . . . , -1}.       5.4. -
+      6.3.3         ,
+   2  .2.4.
+
+      0, .   0,   {0, 1}2.
+       .     ,(F).
+      .        {0, 1}.
+
+.2.3    
+
+       :
+
+1  || = 3,   .
+2      = 0  1,  0  {0, 1}, 1  {0, 1}2.
+
+3  1  ,   .
+4  0  ().
+
+5    (1 + 0) mod .
+6     + (0 + 2).
+
+7   = ,   .         
+8    belt-hash(OID()   2  0) .
+
+9  0 = ,   .
+
+                                        19
+ 34.101.45-2013
+
+    10     .
+    11  (, ).
+
+    .2.4     
+
+    
+
+         0  {0, 1}  1  {0, 1}2.   
+   :
+
+    1  0  ().
+    2    ().
+
+                                       
+
+    3    {1, 2, . . . ,  - 1} (    5.4).
+
+    4    .                            
+    5  0  belt-hash(OID()   2  0  ) .
+                     
+    6  1  ( -  - (0 + 2 )) mod  2.
+
+    7    0  1.
+
+    8  .
+
+    .2.5     
+               
+
+          :
+
+    1  || = 3,   .
+
+    2      = 0  1,  0  {0, 1}, 1  {0, 1}2.
+
+    3  1  ,   .
+    4 ,    *,(F).    ,   .
+    5  0  ().
+
+    6   ().                         
+    7    belt-hash(OID()  2  0) .
+                              ( )  
+    8    (1 + ) mod   + (0 + 2 )( - ( + 2 )).
+
+    9   = ,   .                       
+    10    belt-hash(OID()   2  0  ) .
+
+    11  0 = ,   .
+
+    12  .
+
+     .3      
+      
+
+            {0, 1}3     -
+   *,(F)      4.
+
+20
+                     34.101.45-2013
+
+            
+
+                ()
+
+      
+
+.1   
+
+       .1     .  -
+  ,    .1.
+
+ .1 --   
+
+256  1F66B5B8 4B733967 4533F032 9C74F218 34281FED 0732429E 0C79235F C273E26916
+256  BD1A5650 179D79E0 3FCEE49D 4C2BD5DD F54CE46D 0CF11E4F F87BF7A8 90857FD016
+256  7AC6A603 61E8C817 3491686D 461B2826 190C2EDA 5909054A 9AB84D2A B9D99A9016
+
+.2    
+
+       .2    .   -
+ ,    .1,   ,    .1. 
+   ,   belt-hash.
+
+ .2 --    
+
+     B194BAC8 0A08F53B 366D008E 5816
+
+     ABEF9725 D4C5A835 97A367D1 4494CC25 42F20F65 9DDFECC9 61A3EC55 0CBA8C7516
+256  4C0E74B2 CD5811AD 21F23DE7 E0FA742C 3ED6EC48 3C461CE1 5C33A77A A308B7D216
+256  CCEEF1A3 13A40664 9D15DA0A 851D486A 695B641B 20611776 252FFDCE 39C7106016
+256  7C9EA1F3 3C23D20D FCB8485A 88BE6523 A28ECC32 15B47FA2 89D6C9BE 1CE837C016
+ 0   E36B7F03 77AE4C52 4027C387 FADF1B2016
+ 1   CE72F153 0B71F2B5 FD3A8C58 4FE2E1AE D20082E3 0C8AF650 11F4FB54 649DFD3D16
+
+     E36B7F03 77AE4C52 4027C387 FADF1B20 CE72F153 0B71F2B5 FD3A8C58 4FE2E1AE
+     D20082E3 0C8AF650 11F4FB54 649DFD3D16
+
+     .3    
+
+       .3    .   -
+ ,    .1,   ,    .1. 
+   ,   belt-hash.
+
+                                                                                21
+ 34.101.45-2013
+
+ .3 --  
+
+     B194BAC8 0A08F53B 366D008E 584A5DE4 8504FA9D 1BB6C7AC 252E72C2 02FDCE0D
+     5BE3D612 17B96181 FE6786AD 716B890B16
+     47A63C8B 9C936E94 B5FAB3D9 CBD78366 290F3210 E163EEC8 DB4E921E 8479D413
+     8F112CC2 3E6DCE65 EC5FF21D F4231C2816
+ 
+ 0   9D02EE44 6FB6A29F E5C982D4 B13AF9D3 E90861BC 4CEF27CF 306BFB0B 174A154A16
+ 1   47A63C8B 9C936E94 B5FAB3D9 CBD7836616
+256  290F3210 E163EEC8 DB4E921E 8479D413 8F112CC2 3E6DCE65 EC5FF21D F4231C2816
+256  1D5A382B 962D4ED0 6193258C A6DE535D 8FD7FACB 853171E9 32EF93B5 EE80012016
+     03DBB7B5 BD070363 80BAFA47 FCA7E6CA 3F179EDD D1AE5086 64790918 3628EDDC16
+     47A63C8B 9C936E94 B5FAB3D9 CBD7836616
+
+     0 =  ,    .
+
+    .4   
+
+       .4     .  
+ ,    .1,   ,    .1.
+
+ .4 --   
+
+     B194BAC8 0A08F53B 366D008E 584A5DE4 850416
+     5BE3D612 17B96181 FE6786AD 716B890B16
+
+256  0F51D913 47617C20 BD4AB07A EF4F26A1 AD1362A8 F9A3D42F BE1B8E6F 1C88AAD516
+256  9B4EA669 DABDF100 A7D4B6E6 EB76EE52 51912531 F426750A AC8A9DBB 51C54D8D16
+256  6AB7DBF1 5FCBD768 EE68A173 F7B236EF C15A01E2 AA6CD1FE 98B947DA 7B38A2A016
+     11B3A639 83BCCB6D 32C5943F 66F01D4C EA8CEE35 E4A6AE98 B1407C53 674317AC16
+
+     9B4EA669 DABDF100 A7D4B6E6 EB76EE52 51912531 F426750A AC8A9DBB 51C54D8D
+     EB9289B5 0A46952D 0531861E 45A8814B 008FDC65 DE9FF1FA 2A1F16B6 A280E957
+     A81416
+
+     .5   
+
+       .5     .  
+ ,    .1,   ,    .1.
+
+22
+            34.101.45-2013
+
+ .5 --   
+
+     4856093A 0F6C1301 5FC8E15F 1B23A762 02D2F4BA 6E5EC52B 78658477 F6486DE6
+     87AFAEEA 0EF7BC13 26A7DCE7 A10BA10E 3F91C012 6044B222 67BF30BD 6F1DA29E
+     0647CF39 C1D59A56 BB0194E0 F4F8A2BB16
+256  E12BDC1A E28257EC 703FCCF0 95EE8DF116
+ 1
+     4856093A 0F6C1301 5FC8E15F 1B23A762 02D2F4BA 6E5EC52B 78658477 F6486DE616
+256  87AFAEEA 0EF7BC13 26A7DCE7 A10BA10E 3F91C012 6044B222 67BF30BD 6F1DA29E
+     0647CF39 C1D59A56 BB0194E0 F4F8A2BB16
+     DA4FE935 574DA2F0 117AFE25 971DFD62 9D985CE9 E4F1052C 66445686 2C83CD3716
+     3E2D4915 38A58FA5 108CF809 85222670 661794AB 2423E410 9E785A22 D1529BC616
+
+     B194BAC8 0A08F53B 366D008E 584A5DE4 8504FA9D 1BB6C7AC 252E72C2 02FDCE0D16
+
+     .6    
+
+       .6, .7       
+ ,   6.3.   ,    .1,
+   ,    .1.     , 
+ belt-hash.
+
+ .6 --    ( --  )
+
+ ABEF9725 D4C5A835 97A367D1 4494CC25 42F20F65 9DDFECC9 61A3EC55 0CBA8C7516
+
+     D61E3A91 0550E3BC AD5BF4F5 26FB8DAA DEA9C132 E0BAEE03 169DF4DF 9BD6C20C16
+
+256 829614D8 411DBBC4 E1F2471A 40045864 40FD8C95 53FAB6A1 A45CE417 AE97111E16
+
+ .7 --   
+
+     9D02EE44 6FB6A29F E5C982D4 B13AF9D3 E90861BC 4CEF27CF 306BFB0B 174A154A16
+     BE329713 43FC9A48 A02A885F 194B09A1 7ECDA4D0 1544AF16
+     AE443163 32A85C3B 9F6B31EE EADFF088 D30FE507 021AC86A 3EC8E087 4ED3364816
+256  7ADC8713 283EBFA5 47A2AD9C DFB245AE 0F7B968D F0F91CB7 85D1F932 A358310716
+
+     .7    
+
+       .8 -- .10     , 
+  .    ,   -
+ .1,    ,    .1.     ,
+  belt-hash.  ,    .8    
+ .9, .10.
+
+                                                                                23
+ 34.101.45-2013
+
+ .8 --   
+
+      B194BAC8 0A08F53B 366D008E 58
+
+      E36B7F03 77AE4C52 4027C387 FADF1B20 CE72F153 0B71F2B5 FD3A8C58 4FE2E1AE
+
+      D20082E3 0C8AF650 11F4FB54 649DFD3D16
+
+256   79628979 DF369BEB 94DEF329 9476AED4 14F39148 AA69E31A 7397E8AA 70578AB316
+256   CCEEF1A3 13A40664 9D15DA0A 851D486A 695B641B 20611776 252FFDCE 39C7106016
+256   7C9EA1F3 3C23D20D FCB8485A 88BE6523 A28ECC32 15B47FA2 89D6C9BE 1CE837C016
+
+ .9 --     
+
+      B194BAC8 0A08F53B 366D008E 5816
+
+      5BE3D612 17B96181 FE6786AD 716B890B16
+
+ 0    ABEF9725  D4C5A835  97A367D1  4494CC25 42F20F65  9DDFECC9  61A3EC55  0CBA8C7516
+      8CAC3CF6  7106FFEF  54C55DA7  65D207A5 D6B47FD6  9B894DF1  A17DC067  608B936216
+256   C431B41B  BE8E8022  88737ACF  45A29251 FC736A3C  6F478F77  A7ED271D  5EEDAA5816
+ 256  88573C0E  A51BC6EE  2EAC6EF1  BD74B862 FD73805C  EAD484E3  C4FE02C5  BF2056EA16
+ 256  FAFA4DF2  2B69D948  8B310A4B  A3BEACE9 CA5D8E5C  D187790F  D9357B34  7D4B17E516
+ 0    1697FE6A  073D3B28  C9D0DD83  2A169D7B16
+ 1    8D342FDC  47BC8AAE  B6226448  956E22D6 CC73B62C  B21B66E5  C8DE0A3E  234FB0C616
+
+      1697FE6A 073D3B28 C9D0DD83 2A169D7B 8D342FDC 47BC8AAE B6226448 956E22D6
+
+      CC73B62C B21B66E5 C8DE0A3E 234FB0C616
+
+ .10 --     
+
+         B194BAC8 0A08F53B 366D008E 5816
+         5BE3D612 17B96181 FE6786AD 716B890B 5CB0C0FF 33C35616
+         31CBA14F C2D79AFC D8F50E29 F993FC2C B270BD0A 79D534B3 B1207914 00C8BB18
+         50AD6D3C 78047FCB 46F18608 AC7006AA16
+ 0
+         ABEF9725 D4C5A835 97A367D1 4494CC25 42F20F65 9DDFECC9 61A3EC55 0CBA8C7516
+ 256     3A443648 6039352C BE3370D7 A899F5FA DB5E583D B8A49FB2 7DCC588F 32D6F34416
+ 256     8B3A7766 33C119A0 C6EE9828 BCE4FC56 A806A547 18FAB30B 3DB3B564 39FACAF416
+  ( 10)  26EAF9E5 6A8C0E1F ABDB7114 E10594E4 7DE490C4 45998002 B8E26D2C AABF91AC16
+         31CBA14F C2D79AFC D8F50E29 F993FC2C16
+
+24
+                                                  34.101.45-2013
+
+                      
+
+                     ()
+
+                      .1
+
+.1 
+    :
+
+bign-with-hspec        (7.1) c  , 
+                      ;
+bign-with-hbelt        (7.1) c  ,  -
+                      belt-hash;
+bign-genec                (6.1.3);
+bign-valec                (6.1.4);
+bign-genkeypair          (6.2.2);
+bign-valpubkey           (6.2.3);
+bign-keytransport       (7.2);
+bign-genk                 (6.3.3);
+bign-ibs-with-hspec    (.2) c  , -
+                       ;
+bign-ibs-with-hbelt    (.2) c  , 
+                      belt-hash.
+
+        ,        
+,       -
+ .        -
+    .
+
+      ,     6.2.2,  -
+ bign-pubkey.        
+()  .
+
+        ,    , -
+  :
+
+bign-curve256v1      ,    .1;
+bign-curve384v1      ,    .2;
+bign-curve512v1      ,    .3.
+
+     .2  
+
+       ,       
+ algorithm   .1:
+
+AlgorithmIdentifier ::= SEQUENCE {
+   algorithm OBJECT IDENTIFIER,
+   parameters ANY DEFINED BY algorithm OPTIONAL
+
+}
+
+       , ,    signatureAlgorithm
+ signature        ( 34.101.17),
+     ( 34.101.19),  
+( 34.101.23),       ( 34.101.26).   -
+ ,   algorithm   bign-with-hspec, 
+
+                                                 25
+ 34.101.45-2013
+
+ parameters        .
+   algorithm   bign-with-hbelt,  parameters 
+ NULL,     belt-hash.
+
+      AlgorithmIdentifier     
+keyEncryptionAlgorithm    , -
+     ( 34.101.23).  -
+        . 
+      [ RecipientInfo 
+ ktri, .  34.101.23 ( 9.3)],   algorithm  -
+ bign-keytransport,  parameters   NULL,   
+    0128.
+
+     .3   
+
+        {0, 1}8*     (BIT STRING), -
+ [   , .  34.973 ( 15)]   -
+   .       
+(OCTET STRING),     .
+
+          . ,   
+   34.974    BIT STRING    
+ OCTET STRING   -.
+
+     .4      
+
+        ,     , -
+ 
+
+FieldID ::= SEQUENCE {
+   fieldType OBJECT IDENTIFIER (bign-primefield),
+   parameters INTEGER
+
+}
+
+      fieldType     .   -
+
+     ,   -
+
+ bign-primefield.  parameters     F.
+            F     
+
+  2.
+
+    .5    
+          
+
+DomainParameters ::= CHOICE {
+
+    specified ECParameters,
+
+    named  OBJECT IDENTIFIER,
+
+    implicit NULL
+
+}
+
+       specified    .  named
+     ,      
+ .  implicit     ,  -
+   ,   .
+
+          
+
+26
+                                             34.101.45-2013
+
+ECParameters ::= SEQUENCE {
+
+   version INTEGER {ecpVer1(1)} (ecpVer1),
+
+   fieldID FieldID,
+
+   curve Curve,
+
+   base  OCTET STRING (SIZE(32|48|64)),
+
+   order INTEGER,
+
+   cofactor INTEGER (1) OPTIONAL
+
+}
+
+      version      .1.  -
+    1,    ecpVer1. -
+ fieldID   F,     . -
+ curve    .  base  -
+   .  order     
+ .   cofactor   -
+        ,   -
+.   ()      
+ 1.
+
+           
+
+Curve ::= SEQUENCE {
+
+   a     OCTET STRING (SIZE(32|48|64)),
+
+   b     OCTET STRING (SIZE(32|48|64)),
+
+   seed BIT STRING (SIZE(64))
+
+}
+
+           ,  -
+
+    ,         .
+
+      ,      = (0, )   . 
+   ,       F  ,   .4.
+ -   .
+
+     .6   
+
+                -
+ 4,      
+
+PublicKey ::= BIT STRING (SIZE(512|768|1024))
+
+          ( 34.101.17)   
+( 34.101.19)      
+
+SubjectPublicKeyInfo ::= SEQUENCE {
+
+   algorithm         AlgorithmIdentifier,
+
+   subjectPublicKey PublicKey
+
+}
+
+      algorithm      . -
+ subjectPublicKey    .
+
+            algorithm, 
+ AlgorithmIdentifier,     bign-pubkey,   -
+ parameters --   DomainParameters.
+
+                                            27
+ 34.101.45-2013
+
+     .7    
+              3,   -
+   
+
+Signature ::= BIT STRING (SIZE(384|576|768))
+SignatureValue ::= OCTET STRING (SIZE(48|72|96))
+
+          ( 34.101.17),    
+  ( 34.101.19),       
+( 34.101.26)      Signature,   -
+  ( 34.101.23) --   SignatureValue.
+
+     .8   
+        bign-keytransport     -
+ ,    8.
+        ,   -
+   ( 34.101.23)     
+ encryptedKey  KeyTransRecipientInfo     
+.
+
+     .9     
+             ,   .3,
+    7.      
+
+
+IdSignatureValue ::= OCTET STRING (SIZE(112|168|224))
+
+     .10 
+           -
+     ,      34.101.17,
+ 34.101.19,  34.101.23,  34.101.26.
+      ECParameters   ,   [6],  -
+ :
+     1      bign-primefield 
+ {iso(1) member-body(2) us(840) 10045 4 1 field-type(1) 1}  [6].
+     2        «   -
+» (little-endian),    ,   «   -
+» (big-endian),   [6].
+     3   base   -    -
+.  - .
+      DomainParameters   Parameters,   [6].
+
+     .11  .1
+Bign-module-v2 {iso(1) member-body(2) by(112) 0 2 0 34 101 45 module(1) ver2(2)}
+DEFINITIONS ::=
+BEGIN
+
+   bign OBJECT IDENTIFIER ::= {iso(1) member-body(2) by(112) 0 2 0 34 101 45}
+
+   bign-with-hspec OBJECT IDENTIFIER ::= {bign 11}
+   bign-with-hbelt OBJECT IDENTIFIER ::= {bign 12}
+
+28
+                                                        34.101.45-2013
+
+bign-genec OBJECT IDENTIFIER ::= {bign 21}
+bign-valec OBJECT IDENTIFIER ::= {bign 22}
+bign-genkeypair OBJECT IDENTIFIER ::= {bign 31}
+bign-valpubkey OBJECT IDENTIFIER ::= {bign 32}
+bign-keytransport OBJECT IDENTIFIER ::= {bign 41}
+bign-genk OBJECT IDENTIFIER ::= {bign 61}
+bign-ibs-with-hspec OBJECT IDENTIFIER ::= {bign 71}
+bign-ibs-with-hbelt OBJECT IDENTIFIER ::= {bign 72}
+
+bign-keys OBJECT IDENTIFIER ::= {bign keys(2)}
+bign-pubkey OBJECT IDENTIFIER ::= {bign-keys 1}
+
+bign-curves OBJECT IDENTIFIER ::= {bign curves(3)}
+bign-curve256v1 OBJECT IDENTIFIER ::= {bign-curves 1}
+bign-curve384v1 OBJECT IDENTIFIER ::= {bign-curves 2}
+bign-curve512v1 OBJECT IDENTIFIER ::= {bign-curves 3}
+
+bign-fields OBJECT IDENTIFIER ::= {bign fields(4)}
+bign-primefield OBJECT IDENTIFIER ::= {bign-fields prime(1)}
+
+AlgorithmIdentifier ::= SEQUENCE {
+   algorithm OBJECT IDENTIFIER,
+   parameters ANY DEFINED BY algorithm OPTIONAL
+
+}
+
+DomainParameters ::= CHOICE {
+
+   specified ECParameters,
+
+   named  OBJECT IDENTIFIER,
+
+   implicit NULL
+
+}
+
+ECParameters ::= SEQUENCE {
+
+   version INTEGER {ecpVer1(1)} (ecpVer1),
+
+   fieldID FieldID,
+
+   curve Curve,
+
+   base   OCTET STRING (SIZE(32|48|64)),
+
+   order INTEGER,
+
+   cofactor INTEGER (1) OPTIONAL
+
+}
+
+FieldID ::= SEQUENCE {
+   fieldType OBJECT IDENTIFIER (bign-primefield),
+   parameters INTEGER
+
+}
+
+Curve ::= SEQUENCE {
+
+   a      OCTET STRING (SIZE(32|48|64)),
+
+   b      OCTET STRING (SIZE(32|48|64)),
+
+                                                              29
+ 34.101.45-2013
+
+      seed BIT STRING (SIZE(64))
+   }
+
+    PublicKey ::= BIT STRING (SIZE(512|768|1024))
+
+    SubjectPublicKeyInfo ::= SEQUENCE {
+
+       algorithm  AlgorithmIdentifier,
+
+       subjectPublicKey PublicKey
+
+    }
+
+   Signature ::= BIT STRING (SIZE(384|576|768))
+   SignatureValue ::= OCTET STRING (SIZE(48|72|96))
+   IdSignatureValue ::= OCTET STRING (SIZE(112|168|224))
+END
+
+30
+                                                                                                         34.101.45-2013
+
+                                        
+
+                                                   ()
+
+                           
+
+     .1 
+
+              
+  .        
+ .       ,
+ ,      .
+   [4].
+
+        ,    8.    -
+     .  
+  UTF-8,   [7].
+
+          .     .2.3 
+         . 
+     ,   .3,   
+  .
+
+      .2.3   .    
+          , 
+    .     
+,      .3.
+
+               
+.   ,    ,    
+,        .
+
+      , -,     
+( ,    ,      ..). -
+,      ,   
+    .    , -
+    ,     -
+ ,   ,     
+. -,   ,  ,    (salt,
+«»  [4]).       , 
+       -
+  , . .     .
+
+               
+     .     10000
+   ( ),     64. -
+      .
+
+     .2     
+
+     .2.1    
+
+              
+{0, 1}8*,     {1, 2, . . .}     {0, 1}8*.
+
+             {0, 1}256.
+
+                                                                                                                       31
+ 34.101.45-2013
+
+     .2.2    
+
+       HMAC,    34.101.47 ( 6.1),  
+  belt-hash.    HMACbelt-hash -
+    {0, 1}*     {0, 1}*,  --    {0, 1}256.
+
+         {0, 1}256.      
+.
+
+    .2.3      
+
+           :
+    1    HMACbelt-hash(,   0000000116).
+    2    .
+    3   = 2, 3, . . . ,  :
+
+       1)   HMACbelt-hash(, );
+       2)     .
+    4  .
+
+     .3    
+
+            belt-keywrap
+ belt-keyunwrap,   7.2.2  .
+
+            = 0128     {0, 1}256,
+  .         
+  2.
+
+       belt-keyunwrap   ,    -
+      .
+
+    .4    
+         :
+
+id-PBKDF2              (.2.3);
+id-PBES2             (.3).
+
+        [4]  :
+
+pkcs OBJECT IDENTIFIER ::= {iso(1) member-body(2) us(840) rsadsi(113549) 1}
+pkcs-5 OBJECT IDENTIFIER ::= {pkcs 5}
+id-PBKDF2 OBJECT IDENTIFIER ::= {pkcs-5 12}
+id-PBES2 OBJECT IDENTIFIER ::= {pkcs-5 13}
+
+       id-PBKDF2    algorithm 
+AlgorithmIdentifier (. .2),    parameters  
+
+
+PBKDF2-params ::= SEQUENCE {
+   salt CHOICE {
+      specified OCTET STRING,
+      otherSource AlgorithmIdentifier
+   },
+   iterationCount INTEGER (1..MAX),
+   keyLength INTEGER (32) OPTIONAL,
+   prf AlgorithmIdentifier
+
+}
+
+32
+                                                                                                         34.101.45-2013
+
+      salt     .  
+    specified     otherSource.
+ iterationCount    .  -
+ keyLenght       .  prf 
+ HMACbelt-hash.
+
+       prf  algorithm    hmac-hbelt,
+  parameters --  NULL.  hmac-hbelt  
+ 34.101.47 ( A).
+
+       id-PBES2    algorithm -
+ AlgorithmIdentifier,    parameters  
+
+PBES2-params ::= SEQUENCE {
+
+   keyDerivationFunc AlgorithmIdentifier,
+   encryptionScheme AlgorithmIdentifier
+}
+
+       keyDerivationFunc  algorithm   
+id-PBKDF2,   parameters --   PBKDF2-params.
+
+       encryptionScheme  algorithm   -
+ belt-keywrap256,   parameters --  NULL. -
+ belt-keywrap256    34.101.31 ( ).
+
+     .5  
+       .1        , -
+          .1   .
+
+ .1 --     
+   42313934 42414338 30413038 4635334216
+   10000
+   BE329713 43FC9A4816
+   3D331BBB B1FBBB40 E4BF22F6 CB9A689E F13A77DC 09ECF932 91BFE424 39A72E7D16
+   4EA289D5 F718087D D8EDB305 BA1CE898 0E5EC3E0 B56C8BF9 D5C3E909 CF4C14F0
+        7B8204E6 7841A165 E924945C D07F37E716
+
+                                                                                                                       33
+ 34.101.45-2013
+
+                              
+
+                                 ()
+
+                 - 
+
+     .1     -- 
+
+     .1.1    
+
+         -       5,
+  ,     .
+
+            .   ,  ,
+, .   ,   -- .
+
+             .     
+    ,     .   
+        2-2 .   --  
+ , . . 2-1   < 2,      /4.
+
+     .1.2 
+
+         {2, 3, . . . ,  - 2}    {1, 2, . . . ,  - 1}.
+
+     .1.3   -- 
+
+            :
+     1     2 + 1,   --  ,  --  
+.
+     2   = 1, 2, . . . ,  :
+
+                         
+
+         1)   {2, 3, . . . ,  - 2};
+         2)    mod ;
+         3)   = 1   =  - 1,     2.6;
+         4)   = 1, 2, . . . ,  - 1 :
+
+             (a)   2 mod ;
+
+             (b)   = 1,   ;
+
+             (c)   =  - 1,     2.6;
+
+         5)  ;
+         6) .
+     3  .
+
+    .2   
+
+    .2.1    
+
+           
+
+      {0, 1, . . . ,  - 1}.  ( )
+
+          .
+
+     .2.2 
+
+              . 
+    , .
+
+         {-1, 1}.
+
+34
+                                                                                                   34.101.45-2013
+
+.2.3    
+                 (  )
+
+      :
+1    1.
+2   = 0,   0.
+3   = 1,   .
+4     2,   --   ,  --  .
+5   -- , 
+
+   1)    3 (mod 8)    5 (mod 8),    -.
+6    3 (mod 4)    3 (mod 4),    -.
+7     mod .
+8    .
+9   > 1,     2.
+10  .
+
+                                                                                                                 35
+ 34.101.45-2013
+
+                                       
+
+[1]  .,  .  
+
+     .: , 1988
+
+[2] Hankerson D., Menezes A., Vanstone S. Guide to Elliptic Curve Cryptography
+
+     N. Y.: Springer, 2004
+     (     )
+
+[3] Schnorr C. P. Efficient Signature Generation by Smart Cards
+
+     J. Cryptology, 4(3): 161-174, 1991
+     (      -)
+
+[4] PKCS #5: Password-Based Encryption Standard. Version 2.0
+
+     RSA Laboratories, 1999
+     (    )
+
+[5] Shamir A. Identity-based cryptosystems and signature schemes
+
+     In: Advances in Cryptology -- CRYPTO'84 Proceedings, Lecture Notes in Computer Science, v.
+     196: 47-53, Springer Verlag, 1985
+     (      )
+
+[6] American National Standard X9.62-2005. Public Key Cryptography for the Financial
+    Services Industry: The Elliptic Curve Digital Signature Algorithm (ECDSA)
+
+     American National Standards Institute, 2005
+     (       .  
+           (ECDSA))
+
+[7] ISO/IEC 10646:2012 Information technology - Universal Coded Character Set (UCS)
+
+     International Organization for Standardization, 2012
+     ( .     (UCS))
+
+36
+                                      34.101.45-2013
+
+            1
+
+                                      
+ 3,       «» -                        «» -
+ «-         «-                          «».
+»        ».
+ 7.2.1,     -                          
+ 3                                      
+         {0, 1}2+||+128 --   .         {0, 1}2+||+128 --  -
+ 7.2.3,                               .
+           -                            
+          
+          = 128 + 8  8  -18           = 129 + 8  8  -18 
+ ,       . . .  08                   . . .  08
+ .6,       .6, .7                      .6, .7 
+ 1                                     
+          .                              -
+ ,                                   ,   6.3.
+ .6,     AE443163 32A85C3B 9F6B31EE  7ADC8713 283EBFA5 47A2AD9C
+ .7,     EADFF088 D30FE507 021AC86A  DFB245AE 0F7B968D F0F91CB7
+         3EC8E087 4ED3364816         85D1F932 A358310716
+ ,
+ .1,     Bign-genk                   bign-genk
+ 11
+ ,        .2.3  -                     .2.3  -
+ .1,      . -                         . -
+ 4                                         
+            -                           -
+ ,           -                           -
+ .2.2,      ,  -                     ,    
+            -                         .  
+ ,        .3.                           -
+ .2.2,                               ,   
+                                       .3.
+                                        -
+                                     
+
+                                        
+                                     {0, 1}256.    
+                                       .
+
+1   ,    .
+
+                                                                                                                   37
+                                       
+ ,      2   = 1, 2, . . . ,  :
+ .2.3,                                2    .
+2-  -     1)   HMACbelt-hash(, ).     3   = 2, 3, . . . ,  :
+  -     3  .
+                                        1)   HMACbelt-hash(, );
+ ,        encryptionScheme              2)     .
+ .4,     algorithm  -                 4  .
+          belt-keywrap256,              encryptionScheme
+          parameters -- -              algorithm  -
+ ,       NULL.                          belt-keywrap256,
+ .5,                                    parameters -- -
+ .1,    BE329713 43FC9A48 A02A885F     NULL. 
+ 3      194B09A116                    belt-keywrap256  
+ ,                                     34.101.31 ( ).
+ .5,    D9024724 82130F3B 77D09303
+ .1,    03DD7E4E 68630CC0 2B56A8B2    BE329713 43FC9A4816
+ 4      AFA74F09 6BCAC97116
+ ,                                    3D331BBB B1FBBB40 E4BF22F6
+ .5,    248E0CD7 639B1237 76F1CEC1    CB9A689E F13A77DC 09ECF932
+ .1,    FCECE708 C2DFC53F 78ECEA6C    91BFE424 39A72E7D16
+ 5, 6   33B4C3C1 E6183AD6 D8A18CFA
+ ,      F540976E 1022B89D BA32DA1816  4EA289D5 F718087D  D8EDB305
+ .1.2,                                BA1CE898 0E5EC3E0  B56C8BF9
+                                      D5C3E909 CF4C14F0  7B8204E6
+ ,                                    7841A165 E924945C  D07F37E716
+ .1.3,                                
+          
+ ,                                      -- 
+ .2.1,     3 (mod 4)    3
+        (mod 4),    -.                   
+ ,
+ .2.3,                                   3 (mod 4)    3
+ 6                                    (mod 4),    -.
+
+38
+
