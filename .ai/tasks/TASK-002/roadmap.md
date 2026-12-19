@@ -1,7 +1,7 @@
 # TASK-002 — Арифметика больших чисел и ЭК
 
 - **Current Stage:** pm
-- **Status:** RETURNED
+- **Status:** DONE
 - **Pipeline:** Complex (pm -> ba -> sa -> architector -> developer -> qa -> pm)
 
 ## Handover Table
@@ -28,3 +28,5 @@
 - 2026-12-18 [HANDOVER] architector -> developer: arch-plan.md ready (2 sequential workstreams: F_p field, then EC curve; BigInteger internal, Jacobian scalar mult).
 - 2026-12-19 [HANDOVER] developer -> qa: код и тесты реализованы, эталоны верифицированы вычислительно (Bee2 + Д.1/Д.2). Локальная сборка невозможна (нет .NET SDK) — QA обязан выполнить dotnet build/test на машине с SDK 10.0 (см. dev-report.md).
 - 2026-12-19 [RETURN] qa -> pm: FAIL по формальному признаку — AC-10 не подтверждён (в среде нет .NET SDK, прогон невозможен). AC-1..AC-9 верифицированы вычислительно, дефектов кода нет. Требуется решение pm: установка SDK и прогон, либо приёмка.
+- 2026-12-19 [RESOLVE] pm: пользователь разрешил установку SDK; winget установил .NET SDK 10.0.405. Прогон: build OK, test 81/81 PASS (фикс: TestBit -> сдвиг+маска). Задача принята.
+- 2026-12-19 [DONE] pm: summary.md создан, TASK-002 закрыт.

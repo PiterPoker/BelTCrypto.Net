@@ -119,7 +119,7 @@ internal sealed class BignCurve : IBignCurve
         for (int i = bits - 1; i >= 0; i--)
         {
             result = JacobianDouble(result);
-            if (k.TestBit(i)) result = JacobianAdd(result, addend);
+            if (((k >> i) & BigInteger.One).IsOne) result = JacobianAdd(result, addend);
         }
 
         if (result.Z.IsZero) return BignPoint.Infinity;
