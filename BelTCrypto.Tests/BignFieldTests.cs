@@ -283,6 +283,30 @@ public class BignFieldTests
         });
     }
 
+    [Test]
+    [Description("TASK-009: little-endian результат обязан полностью перезаписывать выходной буфер, включая старшие нулевые байты")]
+    public void ToLittleEndian_ShortValue_ClearsEntireDestination([Values(32, 48, 64)] int operandBytes)
+    {
+        byte[] destination = Enumerable.Repeat((byte)0xA5, operandBytes).ToArray();
+
+        BignMath.ToLittleEndian(BigInteger.One, destination);
+
+        byte[] expected = new byte[operandBytes];
+        expected[0] = 1;
+        Assert.That(destination, Is.EqualTo(expected));
+    }
+
+    [Test]
+    [Description("TASK-009: операнды арифметики F_p обязаны принадлежать диапазону [0, p-1]")]
+    public void Add_NonCanonicalOperand_Throws()
+    {
+        IBignField field = BignFieldFactory.Create(P256);
+        byte[] zero = new byte[32];
+        byte[] output = new byte[32];
+
+        Assert.Throws<ArgumentException>(() => field.Add(P256, zero, output));
+    }
+
     private static void AssertResult(
         IBignField field, int bytes, Action<byte[], byte[], byte[]> operation,
         BigInteger expected, BigInteger x, BigInteger y)

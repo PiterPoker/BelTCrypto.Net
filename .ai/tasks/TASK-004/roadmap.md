@@ -8,9 +8,9 @@
 
 | Step | From | To | Input Artifact | Output Artifact | Exit Criteria | Status |
 |---|---|---|---|---|---|---|
-| 1 | pm | ba | TASK-004/concept.md, docs/bign-spec296.pdf | ba-spec.md | AC на все 4 вида преобразований | PENDING |
-| 2 | ba | sa | ba-spec.md | sa-contracts.md | Сигнатуры функций маршаллинга | PENDING |
-| 3 | sa | architector | sa-contracts.md | arch-plan.md | Размещение в Core (например, BignConvert) | PENDING |
+| 1 | pm | ba | TASK-004/concept.md, docs/bign-spec296.pdf; docs/bign-2.96/spec/; docs/bee2/ | ba-spec.md | AC на DER OID-кодирование и строгий разбор | PENDING |
+| 2 | ba | sa | ba-spec.md | sa-contracts.md | Сигнатуры OID-кодека | PENDING |
+| 3 | sa | architector | sa-contracts.md | arch-plan.md | Размещение в Core (например, BignOid) | PENDING |
 | 4 | architector | developer | arch-plan.md | код + тесты | dotnet build/test PASS | PENDING |
 | 5 | developer | qa | код, ba-spec.md | qa-report.md | AC PASS | PENDING |
 | 6 | qa | pm | qa-report.md | summary.md | pm приёмка | PENDING |

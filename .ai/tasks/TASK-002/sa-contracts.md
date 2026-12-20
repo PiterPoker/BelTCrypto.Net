@@ -81,8 +81,8 @@
 | AC-2 | Add/Sub/Mul/Invert/Negate, контракт результата [0, p−1] | property-тесты на трёх уровнях |
 | AC-3 | Sqrt + IsQuadraticResidue | тесты корней квадратов и отрицательных случаев |
 | AC-4 | CreateCurve + AddPoints/DoublePoint/MultiplyScalar | эталон E_4,1(F_7), п. 4.2.4 |
-| AC-5 | MultiplyScalar | эталонные k·G из Прил. Д.1 (curve256v1), сравнение little-endian |
-| AC-6 | IsOnCurve | положительные (Д.1) и отрицательные (±1 по координате) |
+| AC-5 | MultiplyScalar | эталонные k·G из Прил. Г.1/Г.2 (curve256v1), сравнение little-endian |
+| AC-6 | IsOnCurve | положительные (Г.1/Г.2) и отрицательные (±1 по координате) |
 | AC-7 | MultiplyScalar (производительность) | бенч-тест 100 итераций < 50 мс |
 | AC-8 | флаг бесконечности в Add/Double/Multiply | юнит-тесты ∞-арифметики |
 | AC-9 | частные случаи сложения (п. 4.2.4) | юнит-тесты P + (−P), y = 0 |

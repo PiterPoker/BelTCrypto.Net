@@ -36,7 +36,7 @@ internal sealed class BignCurve : IBignCurve
 
     public bool IsOnCurve(ReadOnlySpan<byte> x, ReadOnlySpan<byte> y)
     {
-        // п. 6.2.3: 0 < x, y < p и y² ≡ x³ + ax + b (mod p)
+        // п. 6.2.3: 0 ≤ x, y < p и y² ≡ x³ + ax + b (mod p)
         if (x.Length != _bytes || y.Length != _bytes) return false;
 
         BigInteger xi = BignMath.FromLittleEndian(x);

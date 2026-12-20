@@ -77,5 +77,8 @@ internal static class BignMath
 
     /// <summary>Запись числа в little-endian октетную строку фиксированной длины.</summary>
     internal static void ToLittleEndian(BigInteger value, Span<byte> destination)
-        => value.TryWriteBytes(destination, out _, isUnsigned: true, isBigEndian: false);
+    {
+        destination.Clear();
+        value.TryWriteBytes(destination, out _, isUnsigned: true, isBigEndian: false);
+    }
 }

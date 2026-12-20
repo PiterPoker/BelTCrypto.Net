@@ -8,7 +8,7 @@
 
 | Step | From | To | Input Artifact | Output Artifact | Exit Criteria | Status |
 |---|---|---|---|---|---|---|
-| 1 | pm | ba | TASK-003/concept.md, docs/bign-spec296.pdf | ba-spec.md | AC на genec/valec/genkeypair/valpubkey/genk | DONE |
+| 1 | pm | ba | TASK-003/concept.md, docs/bign-spec296.pdf; docs/bign-2.96/spec/; docs/bee2/ | ba-spec.md | AC на genec/valec/genkeypair/valpubkey/genk | DONE |
 | 2 | ba | sa | ba-spec.md | sa-contracts.md | Контракты типов ключей, кривых, генk | DONE |
 | 3 | sa | architector | sa-contracts.md | arch-plan.md | План модулей + хранение констант кривых | DONE |
 | 4 | architector | developer | arch-plan.md | код + тесты | dotnet build/test PASS | DONE |
@@ -29,3 +29,4 @@
 - 2026-12-20 [PASS] qa -> pm: все AC-1–AC-14 подтверждены, 176/176 тестов пройдено, дефектов не найдено.
 - 2026-12-20 [ACCEPTED] pm: итоговая приёмка завершена, summary.md создан, задача закрыта.
 - 2026-12-20 [COMMITTED] pm: реализация зафиксирована локальным коммитом 104bbc6; активная задача переключена на TASK-004.
+- 2026-12-20 [AUDIT] TASK-009: реализация повторно сверена с TeX-стандартом и Bee2; алгоритмы TASK-003 подтверждены, исправления относились к базовой сериализации/валидации TASK-002. Полный прогон 180/180 PASS.

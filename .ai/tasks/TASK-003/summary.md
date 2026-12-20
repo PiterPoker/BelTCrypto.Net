@@ -22,7 +22,7 @@
 ## Известные ограничения / tech debt
 - Полный подсчёт порядка кривой требует внешнего `BignPointCountHandler`; алгоритм SEA не входит в задачу.
 - Унаследованная из TASK-002 арифметика `BigInteger` не обеспечивает постоянное время выполнения.
-- DER OID `belt-hash` встроен как константа; общий ASN.1/OID-кодек остаётся в TASK-004, кодирование `ECParameters` — в TASK-007.
+- DER OID `belt-hash` встроен как константа; общий OID-кодек остаётся в TASK-004, кодирование `ECParameters` — в TASK-008.
 
 ## Ключевые данные для следующих задач
 - TASK-005/TASK-006 используют `IBignNonceGenerator` для одноразового скаляра и `IBignKeyService.ComputePublicKey` для открытого ключа.

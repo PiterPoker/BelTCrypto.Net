@@ -8,11 +8,11 @@
 
 | Step | From | To | Input Artifact | Output Artifact | Exit Criteria | Status |
 |---|---|---|---|---|---|---|
-| 1 | pm | ba | TASK-007/concept.md, docs/bign-spec296.pdf | ba-spec.md | AC на извлечение/формирование/проверку | PENDING |
+| 1 | pm | ba | TASK-007/concept.md, docs/bign-spec296.pdf; docs/bign-2.96/spec/; docs/bee2/ | ba-spec.md | AC на извлечение/формирование/проверку | PENDING |
 | 2 | ba | sa | ba-spec.md | sa-contracts.md | Контракты API ИБ-подписи | PENDING |
 | 3 | sa | architector | sa-contracts.md | arch-plan.md | План модуля в Core | PENDING |
 | 4 | architector | developer | arch-plan.md | код + тесты | dotnet build/test PASS | PENDING |
-| 5 | developer | qa | код, ba-spec.md | qa-report.md | Эталоны Д.8-Д.10 PASS | PENDING |
+| 5 | developer | qa | код, ba-spec.md | qa-report.md | Эталоны Г.8-Г.10 PASS | PENDING |
 | 6 | qa | pm | qa-report.md | summary.md | pm приёмка | PENDING |
 
 ## Правила параллелизации и возвратов

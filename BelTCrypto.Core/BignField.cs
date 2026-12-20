@@ -98,7 +98,11 @@ internal sealed class BignField : IBignField
         if (x.Length != _bytes)
             throw new ArgumentException($"Операнд должен быть {_bytes} байт (2l бит).");
 
-        return BignMath.FromLittleEndian(x);
+        BigInteger value = BignMath.FromLittleEndian(x);
+        if (value >= _p)
+            throw new ArgumentException("Операнд должен принадлежать диапазону [0, p-1].");
+
+        return value;
     }
 
     private void ToBytesLE(BigInteger value, Span<byte> w)
