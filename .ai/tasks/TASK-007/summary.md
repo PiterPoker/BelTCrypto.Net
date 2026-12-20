@@ -32,7 +32,7 @@
 
 ## Git и проверка
 
-- Ветка: `master`; базовый HEAD `d8f41e1`. Коммит не создавался.
+- Ветка: `master`; базовый HEAD `d8f41e1`; коммит реализации `a133e82` (`feat: implement bign identity signatures`), автор `pm-agent.ai`.
 - `dotnet build BelTCrypto.Net.sln --nologo`: 0 ошибок, 0 предупреждений при финальном QA-прогоне.
 - `dotnet test BelTCrypto.Net.sln --no-build --nologo`: **258/258 PASS**, 0 skipped.
 - `git diff --check`: ошибок нет; только стандартное предупреждение LF -> CRLF для roadmap.

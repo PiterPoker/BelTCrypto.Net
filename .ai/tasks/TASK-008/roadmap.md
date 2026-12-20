@@ -1,14 +1,14 @@
 # TASK-008 — Интеграция bign в решение
 
 - **Current Stage:** ba
-- **Status:** PENDING
+- **Status:** IN_PROGRESS
 - **Pipeline:** Complex (pm -> ba -> sa -> architector -> developer (parallel subagents) -> qa -> devops -> pm)
 
 ## Handover Table
 
 | Step | From | To | Input Artifact | Output Artifact | Exit Criteria | Status |
 |---|---|---|---|---|---|---|
-| 1 | pm | ba | TASK-008/concept.md; docs/bign-2.96/spec/; docs/bee2/ | ba-spec.md | AC на интеграцию и ASN.1 | PENDING |
+| 1 | pm | ba | TASK-008/concept.md; docs/bign-2.96/spec/; docs/bee2/ | ba-spec.md | AC на интеграцию и ASN.1 | IN_PROGRESS |
 | 2 | ba | sa | ba-spec.md | sa-contracts.md | Контракты публичного API | PENDING |
 | 3 | sa | architector | sa-contracts.md | arch-plan.md | План слоёв Core/Net, ASN.1-модуль | PENDING |
 | 4 | architector | developer | arch-plan.md | код + тесты | dotnet build/test PASS (параллельно: интерфейсы+фабрики, Net-слой, ASN.1) | PENDING |
@@ -22,3 +22,4 @@
 
 ## Transition Log
 - 2026-12-18 [INIT] pm -> ba: Задача поставлена в очередь.
+- 2026-12-21 [START] pm -> ba: Задача активирована после приёмки и коммита TASK-007.
