@@ -40,8 +40,8 @@ internal class BelTKwp : IBelTKwp
 
     public bool Unprotect(ReadOnlySpan<byte> y, ReadOnlySpan<byte> i, ReadOnlySpan<byte> k, Span<byte> x)
     {
-        // Шаг 1: Проверка длины и кратности (минимум 32 байта)
-        if (y.Length < 32 || (y.Length % 16 != 0))
+        // Шаг 1: Проверка минимальной длины (32 байта).
+        if (y.Length < 32)
         {
             if (x.Length > 0) x.Clear();
             return false;
