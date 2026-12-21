@@ -4,13 +4,13 @@
 
 ## Обзор проекта
 
-**BelTCrypto.Net** — высокопроизводительная реализация национального стандарта Республики Беларусь **СТБ 34.101.31-2020 (belt)** на C# / .NET. Библиотека покрывает все алгоритмы стандарта: базовый блочный шифр `belt-block` (128/192/256 бит), `belt-hash`, `belt-compress`, режимы `ECB`, `CBC`, `CFB`, `CTR`, `MAC`, аутентифицированное шифрование `belt-dwp` и `belt-che`, управление ключами (`belt-keyexpand`, `belt-keyrep`, `belt-kwp`), дисковое шифрование (`belt-bde`, `belt-sde`) и форматное шифрование (`belt-fmt`).
+**BelTCrypto.Net** — реализация национальных стандартов Республики Беларусь **СТБ 34.101.31-2020 (belt)** и **СТБ 34.101.45-2013 (bign)** на C# / .NET. Библиотека покрывает алгоритмы belt: базовый блочный шифр `belt-block` (128/192/256 бит), `belt-hash`, `belt-compress`, режимы `ECB`, `CBC`, `CFB`, `CTR`, `MAC`, аутентифицированное шифрование `belt-dwp` и `belt-che`, управление ключами (`belt-keyexpand`, `belt-keyrep`, `belt-kwp`), дисковое шифрование (`belt-bde`, `belt-sde`) и форматное шифрование (`belt-fmt`). Для bign реализованы параметры и ключи, ЭЦП, транспорт ключа, идентификационная подпись, DER OID и ASN.1-объекты Приложения Д.
 
 Репозиторий: https://github.com/PiterPoker/BelTCrypto.Net. Лицензия — MIT (`LICENSE.txt`).
 
 ## Технологический стек
 
-- **Платформа:** `net10.0` (все три проекта). README упоминает .NET 8.0+/9.0, но фактический `TargetFramework` в `.csproj` — `net10.0`.
+- **Платформа:** `net10.0` (все три проекта), что соответствует `TargetFramework` в `.csproj` и README.
 - **Язык:** C# с `LangVersion latest` (в тестах), `ImplicitUsings` и `Nullable` включены во всех проектах.
 - **Оптимизация:** код написан в стиле low-allocation — `Span<T>`/`ReadOnlySpan<T>`, `stackalloc`, `BinaryPrimitives`, `GC.AllocateArray(pinned: true)`, `[MethodImpl(MethodImplOptions.AggressiveInlining)]`.
 - **Зависимости:** внешних зависимостей у библиотек нет (только BCL). Внешние пакеты — только в тестах: NUnit 4.3.2, NUnit3TestAdapter 5.0.0, Microsoft.NET.Test.Sdk 17.14.0, NUnit.Analyzers 4.7.0, coverlet.collector 6.0.4.
@@ -20,25 +20,26 @@
 Решение `BelTCrypto.Net.sln` содержит три проекта:
 
 ### `BelTCrypto.Core/` — математическое ядро
-- Каждый алгоритм стандарта — отдельный класс: `BelTBlock`, `BelTEcb`, `BelTCbc`, `BelTCfb`, `BelTCtr`, `BelTMac`, `BelTDwp`, `BelTChe`, `BelTBde`, `BelTSde`, `BelTFmt`, `BelTKwp`, `BeltHash`, `BelTCompressor`, `BelTKeyService`, `BelTWideBlock`.
+- Каждый алгоритм belt — отдельный класс: `BelTBlock`, `BelTEcb`, `BelTCbc`, `BelTCfb`, `BelTCtr`, `BelTMac`, `BelTDwp`, `BelTChe`, `BelTBde`, `BelTSde`, `BelTFmt`, `BelTKwp`, `BeltHash`, `BelTCompressor`, `BelTKeyService`, `BelTWideBlock`.
+- Механизмы bign представлены классами `BignCurveParameters`, `BignKeyService`, `BignSignatureService`, `BignKeyTransport`, `BignIdentitySignatureService`, `BignOidCodec` и связанными математическими компонентами. ASN.1-кодеки используют общие `BignDerReader`/`BignDerWriter`; публичные модели включают `BignAlgorithmIdentifier`, `BignDomainParameters` и `BignSubjectPublicKeyInfo`.
 - `BelTMath.cs` — низкоуровневые операции над 32-битными словами (функции `G`, `H`), таблица констант `H` и операции в поле Галуа (`GfBlock`). Класс публичный (`public static`), константы `H` используются и в тестах.
 - `BlockUtils.cs` — хелперы чтения/записи блоков в little-endian.
-- `Interfaces/` — контракты. Иерархия абстракций: базовые `IEncryptor`/`IDecryptor` (без IV), `IEncryptorVI`/`IDecryptorVI` (с синхропосылкой), `ISymmetricStreamCipher`, `IMessageAuthenticationCode`, `IAuthenticatedEncryption`, `ICompressor`, `IDiskEncryption`; конкретные `IBelT*` — тонкие наследники. Комментарии в интерфейсах ссылаются на пункты стандарта (например «7.6.1», «п. 7.8», «Приложение В») — эти ссылки должны сохраняться.
-- `Factories/` — статические фабрики (`BelTBlockFactory`, `BelTHashFactory`, `BelTEcbFactory` и т.д.), возвращающие интерфейсы: `public static IBelTBlock Create() => new BelTBlock();`. Это единственная точка создания объектов ядра снаружи — конкретные классы ядра объявлены `internal`.
+- `Interfaces/` — контракты. Иерархия абстракций belt: базовые `IEncryptor`/`IDecryptor` (без IV), `IEncryptorVI`/`IDecryptorVI` (с синхропосылкой), `ISymmetricStreamCipher`, `IMessageAuthenticationCode`, `IAuthenticatedEncryption`, `ICompressor`, `IDiskEncryption`; конкретные `IBelT*` — тонкие наследники. Для bign доступны `IBignKeyService`, `IBignSignatureService`, `IBignKeyTransport`, `IBignIdentitySignatureService`, `IBignOidCodec` и интерфейсы ASN.1-кодеков. Комментарии в интерфейсах ссылаются на пункты стандарта — эти ссылки должны сохраняться.
+- `Factories/` — статические фабрики (`BelTBlockFactory`, `BignKeyServiceFactory`, `BignSignatureServiceFactory`, `BignAsn1CodecFactory` и т.д.), возвращающие интерфейсы. Это единственная точка создания сервисов ядра снаружи — конкретные классы реализаций объявлены `internal`.
 
 ### `BelTCrypto.Net/` — слой управления ключами и высокоуровневый API
-- `Interfaces/` — `ISecureCryptoKey`, `ISessionKeyManager`, `IKeyQuotaTracker`.
-- `SecureCryptoKey.cs` — ключ, хранящийся в виде XOR-маски в pinned-массивах; размаскировка только в `stackalloc`-буфер с обязательным `CryptographicOperations.ZeroMemory` в `finally`.
+- `Interfaces/` — `ISecureCryptoKey`, `ISessionKeyManager`, `IKeyQuotaTracker`, `ISecureBignPrivateKey` и интерфейсы managed-провайдеров bign.
+- `SecureCryptoKey.cs` и `SecureBignPrivateKey.cs` — ключи, хранящиеся в виде XOR-маски в pinned-массивах; размаскировка только в `stackalloc`-буфер с обязательным `CryptographicOperations.ZeroMemory` в `finally`.
 - `SessionKeyManager.cs` — вывод рабочих (сессионных) ключей из мастер-ключа через `belt-keyrep` (`IBelTKeyService.Rep`) с счётчиком ротации.
 - `InMemoryQuotaTracker.cs` — атомарный (через `ConcurrentDictionary`) учёт криптографической квоты ключа; лимиты из Приложения В стандарта (2³² блоков для ECB/CBC/CFB/DWP/MAC, 2⁶⁴ для CTR, реализовано как `long.MaxValue`). При превышении выбрасывается `CryptographicException`.
 - `KeyQuotaExceededException.cs`, `BelTEncryptionMode.cs` — enum режимов (`Ecb, Cbc, Cfb, Ctr, Mac, Dwp`).
-- `Providers/` — пары `IManaged*Provider`/Managed*Provider для ECB/CBC/CFB/CTR/MAC/DWP. Провайдер принимает `ISecureCryptoKey`, проверяет/захватывает квоту, размаскирует ключ на стек, вызывает ядро и затирает ключ. Для MAC квота списывается на 1 сообщение, для остальных — за блок (16 байт, округление вверх).
+- `Providers/` — managed-провайдеры для belt ECB/CBC/CFB/CTR/MAC/DWP и bign ЭЦП/IBS/транспорта ключа. Belt-провайдеры проверяют и захватывают квоту; bign-провайдеры адаптируют защищённый закрытый ключ к существующим Core-сервисам. Все размаскируют ключ на стек и затирают его после вызова.
 - `Services/BelTEcbCryptoService.cs` — сервис потокового шифрования с автоматической ротацией ключей и событием `OnKeyRotated` (uint-маркер ротации, который надо записывать рядом с шифротекстом).
-- `Factories/` — `SecureCryptoKeyFactory`, `SessionKeyManagerFactory`, `KeyQuotaTrackerFactory`, `ManagedProviderFactory`.
+- `Factories/` — `SecureCryptoKeyFactory`, `SessionKeyManagerFactory`, `KeyQuotaTrackerFactory`, `ManagedProviderFactory`, `SecureBignPrivateKeyFactory`, `ManagedBignProviderFactory`.
 
 ### `BelTCrypto.Tests/` — тесты NUnit
-- Один файл тестов на алгоритм (`BelTBlockTests`, `BelTCbcTests`, `BelTHashTests`, ...), плюс интеграционный `BelTEcbCryptoServiceIntegrationTests.cs` и `HelperExtensions.cs`.
-- Критерий верности — **эталонные векторы из Приложения А стандарта СТБ 34.101.31** (таблицы `H` из `BelTMath` берутся как ключи/данные из примеров А.1 и т.п.). В тестах бывают «трассы» — пошаговые промежуточные значения `(a, b, c, d)` из примеров стандарта.
+- Тесты сгруппированы по алгоритмам belt и bign; отдельные файлы покрывают ASN.1-кодеки, защищённые ключи, managed-провайдеры и сквозные сценарии. `BignStandardExamplesIntegrationTests` связывает примеры Г.1–Г.10 с публичными регрессионными тестами.
+- Критерий верности belt — **эталонные векторы из Приложения А СТБ 34.101.31**, включая пошаговые трассы `(a, b, c, d)`. Критерий верности bign — **Приложение Г СТБ 34.101.45**, DER OID — Приложение А, ASN.1-структуры — Приложение Д с учётом официальных поправок.
 - Обязательный `using NUnit.Framework` задан глобально через `<Using Include="NUnit.Framework" />` в `.csproj`.
 
 ## Сборка и тестирование
@@ -72,15 +73,15 @@ dotnet test               # запуск всех тестов (NUnit)
 
 ## Стратегия тестирования
 
-- Эталон — Приложение А СТБ 34.101.31-2020: каждый тест сравнивает результат с официальным примером стандарта (часто через пошаговую трассу состояния).
+- Эталоны — Приложение А СТБ 34.101.31-2020 для belt и Приложения А/Г/Д СТБ 34.101.45-2013 для bign: тесты сравнивают результаты с официальными примерами и проверяют каноничность DER.
 - Фреймворк — NUnit 4 (`[TestFixture]`, `[SetUp]`, `[Test]`, `[Description]`); логирование в тестах — через `TestContext.Out.WriteLine`.
 - Интеграционные сценарии собираются через фабрики (как `BelTEcbCryptoServiceIntegrationTests`), без мок-фреймворков.
 
 ## Ветки и процесс
 
-- Основная ветка — `master`; разработка идёт через `develops` и `develops-asymmetric` (последняя, судя по имени, — под асимметричную криптографию, которой в ядре пока нет). Изменения приходят через pull request'ы из `develops` в `master`.
+- Основная ветка — `master`; разработка идёт через `develops` и `develops-asymmetric`. Асимметричная криптография bign интегрирована в Core и Net. Изменения приходят через pull request'ы из `develops` в `master`.
 
 ## Важные замечания
 
-- README указывает .NET 8.0+/9.0 и C# 12/13, но проекты собраны под `net10.0` — при расхождении доверяйте `.csproj`.
-- Локальная среда, в котором выполнялась разведка проекта, не содержит .NET SDK, поэтому `dotnet build`/`dotnet test` в ней не запускались — убедитесь в прохождении тестов в среде с установленным SDK 10.0 перед внесением изменений.
+- Проекты и README указывают `net10.0`; перед завершением изменений запускайте `dotnet build` и полный `dotnet test` с установленным SDK 10.0.
+- Для bign-with-hspec/bign-ibs-with-hspec вызывающий код передаёт готовое хэш-значение нужной длины и DER OID(h); внешние хэш-алгоритмы не реализованы. Унаследованная арифметика `BigInteger` не обеспечивает постоянное время секретных вычислений.
