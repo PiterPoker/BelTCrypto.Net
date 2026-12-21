@@ -33,7 +33,6 @@
 * **Управление ключами:** `belt-keyexpand`, `belt-keyrep`, `belt-kwp`.
 * **Специальные:** `belt-bde`, `belt-sde` (дисковое шифрование), `belt-fmt` (форматное).
 
-<<<<<<< HEAD
 ### Алгоритмы bign
 
 * **Параметры и ключи:** стандартные кривые `bign-curve256v1`, `bign-curve384v1`, `bign-curve512v1`, генерация и проверка параметров и ключевых пар.
@@ -95,12 +94,6 @@ byte[] publicKey = decoded.PublicKey;
 
 ### 1. Требования
 Убедитесь, что у вас установлен [.NET SDK 10.0](https://dotnet.microsoft.com/download).
-=======
-## Как запустить
-
-### 1. Требования
-Убедитесь, что у вас установлен [.NET SDK 8.0](https://dotnet.microsoft.com/download) или выше.
->>>>>>> ca91c375c3804ee12e62fc31b357c117b9e59034
 
 ### 2. Клонирование и сборка
 ```bash
