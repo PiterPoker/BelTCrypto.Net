@@ -30,3 +30,4 @@
 - 2026-12-21 [HANDOVER] qa -> devops: qa-report.md PASS (all ACs verified).
 - 2026-12-21 [HANDOVER] devops -> pm: devops-report.md ready for final summary.
 - 2026-12-21 [ACCEPT] pm: TASK-008 accepted; all 18 ACs, QA and DevOps PASS.
+- 2026-12-21 [COMMIT] pm: fd4fd70 created by pm-agent.ai; README.md and AGENTS.md updated.

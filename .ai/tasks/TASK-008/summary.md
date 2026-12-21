@@ -36,7 +36,7 @@
 ## Git и проверка
 
 - Ветка: `master`; базовый HEAD при приёмке: `ff87d3b`.
-- Коммит TASK-008 не создавался.
+- Коммит TASK-008: `fd4fd70` (`feat: integrate bign asn1 and secure keys`), автор `pm-agent.ai`; README и AGENTS.md включены.
 - `dotnet build BelTCrypto.Net.sln --nologo`: 0 ошибок, 0 предупреждений.
 - `dotnet test BelTCrypto.Net.sln --no-build --nologo`: **331/331 PASS**, 0 skipped.
 - Bign-фильтр: **280/280 PASS**.
