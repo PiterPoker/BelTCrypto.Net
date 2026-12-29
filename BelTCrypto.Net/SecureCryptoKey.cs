@@ -3,9 +3,16 @@ using System.Security.Cryptography;
 
 namespace BelTCrypto.Net;
 
+/// <summary>
+/// Универсальное хранилище октетной строки (ключевого материала произвольной длины)
+/// под XOR-маской в pinned-массивах. Конкретные ограничения на длину (32 байта для belt,
+/// 0…257 байт для brng-HMAC и т.п.) проверяются провайдерами и сервисами Net-слоя.
+/// </summary>
 internal sealed class SecureCryptoKey : IDisposable, ISecureCryptoKey
 {
     public Guid Id { get; }
+
+    public int Length => _maskedKey.Length;
 
     private readonly byte[] _maskedKey;
     private readonly byte[] _mask;
@@ -13,9 +20,6 @@ internal sealed class SecureCryptoKey : IDisposable, ISecureCryptoKey
 
     public SecureCryptoKey(ReadOnlySpan<byte> keyMaterial, Guid? id = null)
     {
-        if (keyMaterial.Length != 32)
-            throw new ArgumentException("Ключ BelT должен быть 256 бит (32 байта).");
-
         Id = id ?? Guid.NewGuid();
 
         // GC.AllocateArray с pinned: true доступен с .NET 5.

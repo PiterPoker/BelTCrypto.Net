@@ -7,6 +7,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <InternalsVisibleTo Include="BelTCrypto.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\BelTCrypto.Core\BelTCrypto.Core.csproj" />
   </ItemGroup>
 
